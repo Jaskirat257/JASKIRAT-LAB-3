@@ -26,4 +26,4 @@ export default function ColorBox({ color, palette = [] }) {
       title="Click me to change color!" // Tooltip when we hover
     />
   );
-}
+}GIT 
